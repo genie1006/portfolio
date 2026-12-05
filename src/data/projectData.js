@@ -1,4 +1,4 @@
-const worksData = [
+const projectData = [
   {
     id: 4,
     slug: "hancolog",
@@ -14,7 +14,7 @@ const worksData = [
 
     role: [],
 
-    stack: [HTML5, CSS3, JavaScript, jQuery, Photoshop, Figma, React, Git, GitHub, Vite,],
+    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma", "React", "Git", "GitHub", "Vite",],
 
     summary: "한 코, 한 코 기록하는 뜨개 커뮤니티",
 
@@ -55,7 +55,7 @@ const worksData = [
   {
     id: 3,
     slug: "chateau-de-monaco",
-    title: "CHÂTEAU DE MONACO",
+    title: "chateau de monaco",
     category: "TEAM",
 
     // 작업 기간
@@ -77,7 +77,7 @@ const worksData = [
     ],
 
     // 사용 기술 및 프로그램
-    stack: [HTML5, CSS3, JavaScript, jQuery, Photoshop, Figma, React, Git, GitHub, Vite,],
+    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma", "React", "Git", "GitHub", "Vite",],
 
     // 프로젝트 한 줄 소개
     summary: "예술과 휴식이 공존하는 럭셔리 리조트 웹사이트",
@@ -117,10 +117,7 @@ const worksData = [
     },
 
     // 대표 이미지
-    thumbnail: "/img/",
-
-    // 상세 페이지 이미지
-    images: [/img/chateau.png],
+    images: ["/img/chateau.png"],
   },
 
   {
@@ -137,7 +134,7 @@ const worksData = [
     featured: true,
 
     role: [],
-    stack: [],
+    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma", "React", "Git", "GitHub", "Vite",],
 
     summary: "음악의 반복과 즐거움을 표현한 브랜드 웹사이트",
 
@@ -190,7 +187,7 @@ const worksData = [
 
     role: [],
 
-    stack: [HTML5, CSS3, JavaScript, jQuery, Photoshop, Figma, React, Git, GitHub, Vite,],
+    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma", "React", "Git", "GitHub", "Vite",],
 
     summary: "한 코, 한 코 기록하는 뜨개 커뮤니티",
 
@@ -229,4 +226,4 @@ const worksData = [
   },
 ];
 
-export default worksData;
+export default projectData;

@@ -3,8 +3,9 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
 import { Header } from './assets/conponents/Header'
 import { Home } from './assets/pages/Home'
-import { Work } from './assets/pages/Work'
+import { Project } from './assets/pages/Project'
 import { Footer } from './assets/conponents/Footer'
+import { ProjectDetail } from './assets/pages/ProjectDetail'
 
 function App() {
   return (
@@ -13,7 +14,8 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/work" element={<Work />} />
+        <Route path="/project" element={<Project />} />
+        <Route path="/projectdetail" element={<ProjectDetail />} />
       </Routes>
 
       <Footer />

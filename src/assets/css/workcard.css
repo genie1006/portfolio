@@ -1,0 +1,56 @@
+.workcard{
+  padding: 2.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--bg_y);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+.workcard .work_img{
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.workcard .work_info{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  flex: 1;
+}
+.workcard .work_info .category{
+  width: fit-content;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--bg_g);
+  color: var(--bg_g);
+}
+.workcard .work_info .category.TEAM{
+  color: var(--bg_b);
+  border-color: var(--bg_b);
+}
+.workcard .work_info .work_tit{}
+.workcard .work_info .summary{
+  color: var(--text_bl);
+}
+
+
+.workcard .detail_btn{
+  padding: 1rem;
+  border-radius: 20px;
+  display: flex;
+  gap: 1rem;
+  background-color: var(--text);
+  text-align: center;
+}
+.detail_btn>h5{
+  color: var(--bg);
+}
+.detail_btn>img{
+  width: 1.5rem;
+  object-fit: contain;
+  object-position: center;
+}

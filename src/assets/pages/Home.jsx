@@ -1,7 +1,7 @@
 import React from 'react'
 import { Hero } from '../conponents/Hero'
 import { TechStack } from '../conponents/TechStack'
-import { Project } from '../conponents/Project'
+import { Work } from '../conponents/Work'
 import { Info } from '../conponents/Info'
 
 export const Home = () => {
@@ -9,7 +9,7 @@ export const Home = () => {
     <main>
       <Hero />
       <TechStack />
-      <Project />
+      <Work />
       <Info />
     </main>
   )

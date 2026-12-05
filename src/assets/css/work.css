@@ -1,0 +1,13 @@
+#work{
+  border-top: 1px solid var(--bg_b);
+  padding: 100px 0;
+}
+
+.work_list{
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+}
+.work_list .workcard{
+  flex: 1;
+}
