@@ -1,7 +1,12 @@
 import React from 'react'
+import { Title } from '../conponents/Title'
 
 export const ProjectDetail = () => {
   return (
-    <div>ProjectDetail</div>
+    <main>
+      <Title />
+      
+
+    </main>
   )
 }

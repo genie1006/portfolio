@@ -13,7 +13,7 @@ export const Header = () => {
         <nav className='nav'>
           <ul className='clearfix'>
             <li>
-              <Link to="/work">
+              <Link to="/project">
                 <h5 className='en'>PROJECT</h5>
               </Link>
             </li>

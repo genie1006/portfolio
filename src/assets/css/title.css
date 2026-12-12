@@ -1,0 +1,11 @@
+.pro_tit{
+  padding-top: 5rem;
+  border-bottom: 1px solid var(--bg_b);
+}
+.pro_tit h4{
+  text-transform: uppercase;
+  color: var(--bg_b);
+}
+.pro_tit h1{
+  text-transform: uppercase;
+}

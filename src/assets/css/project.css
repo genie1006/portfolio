@@ -1,0 +1,75 @@
+.array{
+  padding: 2.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.array .array_cate{}
+.array .array_cate button{
+  background-color: transparent;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+.array .array_cate .category{
+  width: fit-content;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--bg_b);
+  color: var(--bg_b);
+}
+.array .array_cate .category.active{
+  color: var(--bg);
+  background-color: var(--bg_b);
+}
+
+.array .array_order{
+  position: relative;
+}
+.array .array_order .order_btn{
+  min-width: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--bg_b);
+}
+.array .array_order .order_btn .arrow{
+  width: 0.35rem;
+  height: 0.35rem;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -0.2rem;
+}
+
+.array .array_order .order_list{
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: var(--bg);
+  min-width: 4.5rem;
+  padding: 0.4rem 0;
+  z-index: 10;
+  border-radius: 10px;
+  border: 1px solid var(--bg_b);
+}
+.array .array_order .order_list button{
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--bg_b);
+}
+
+.works{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  padding-bottom: 5rem;
+}
+.works .workcard{
+}
