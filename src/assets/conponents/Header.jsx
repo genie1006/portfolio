@@ -6,7 +6,7 @@ export const Header = () => {
   return (
     <header id='header'>
       <div className="inner clearfix">
-        <h2 className='logo en'>
+        <h2 className='logo'>
           <Link to="/">JINHEE</Link>
         </h2>
 
@@ -14,17 +14,17 @@ export const Header = () => {
           <ul className='clearfix'>
             <li>
               <Link to="/project">
-                <h5 className='en'>PROJECT</h5>
+                <h5>PROJECT</h5>
               </Link>
             </li>
             <li>
               <a href="/#about">
-                <h5 className='en'>ABOUT</h5>
+                <h5>ABOUT</h5>
               </a>
             </li>
             <li>
               <a href="/#contact">
-                <h5 className='en'>CONTACT</h5>
+                <h5>CONTACT</h5>
               </a>
             </li>
           </ul>

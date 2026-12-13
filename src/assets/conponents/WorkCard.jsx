@@ -14,7 +14,7 @@ export const WorkCard = ({ project }) => {
       </div>
 
       <Link to={`/projectdetail/${project.slug}`} className='detail_btn'>
-        <h5 className='en'>VIEW PROJECT DETAIL</h5>
+        <h5>VIEW PROJECT DETAIL</h5>
         <img src={`${import.meta.env.BASE_URL}img/arrow-right.png`} alt="화살표_아이콘" />
       </Link>
     </article>

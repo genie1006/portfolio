@@ -51,10 +51,6 @@ body{}
   position: relative;
 }
 
-/* font-family */
-.ko{font-family: var(--font_Ko);}
-.en{font-family: var(--font_En);}
-
 .clearfix::before, .clearfix::after{
   content: "";
   display: block;

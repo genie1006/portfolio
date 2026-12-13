@@ -8,9 +8,11 @@
   --bg_p: #c086e8;
 
   --font_En: "Bricolage Grotesque", sans-serif;
-  --font_Ko: 'Paperozi';
+  --font_Ko: "Paperozi", sans-serif;
 
-  font: 20px var(--font_Ko);
+  --font_Main: var(--font_En), var(--font_Ko);
+
+  font: 20px var(--font_Main);
   color: var(--text);
   background: var(--bg);
 

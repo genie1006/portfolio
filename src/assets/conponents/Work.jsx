@@ -15,7 +15,7 @@ export const Work = () => {
   return (
     <section id='work'>
       <div className="inner">
-        <h4 className='en'>MY PROJECT</h4>
+        <h4>MY PROJECT</h4>
 
         <section className='work_list'>
           {bestProjects.map((project) => (
