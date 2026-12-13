@@ -1,0 +1,56 @@
+.detail_info{
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.detail_info article{}
+
+.detail_info article h5{
+  /* margin-bottom: 0.5rem; */
+}
+
+.detail_info article .info_list{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.25rem;
+}
+.detail_info article .info_list span{
+  position: relative;
+}
+.detail_info article .info_list span:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -0.75rem;
+  top: 50%;
+  width: 0.25rem;
+  height: 0.25rem;
+  border-radius: 50%;
+  background-color: var(--text_bl);
+}
+
+.detail_info article ul{
+  /* display: flex;
+  flex-direction: column;
+  gap: 0.5rem; */
+}
+.detail_info article ul li{
+  color: var(--text_bl);
+  position: relative;
+  padding-left: 15px;
+}
+.detail_info article ul li::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 0.25rem;
+  height: 0.25rem;
+  border-radius: 50%;
+  background: currentColor;
+  /* currentColor : 글자 색상 그대로 */
+}
+
+.detail_info article h4{
+  color: var(--text_bl);
+}

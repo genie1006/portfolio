@@ -22,21 +22,9 @@ const projectData = [
       "뜨개 활동과 작업 과정을 기록하고 사람들과 소통할 수 있는 커뮤니티 웹사이트입니다. 상품 판매보다는 기록과 정보 공유, 모임을 중심으로 구성했습니다.",
 
     keyPoints: [
-      {
-        title: "HORIZONTAL SCROLL",
-        description:
-          "GSAP을 활용해 데스크톱 환경에서 가로로 이동하는 콘텐츠를 구현했습니다.",
-      },
-      {
-        title: "SWIPER",
-        description:
-          "모바일 환경에서는 Swiper를 활용해 콘텐츠를 편리하게 탐색할 수 있도록 구성했습니다.",
-      },
-      {
-        title: "RESPONSIVE WEB",
-        description:
-          "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성했습니다.",
-      },
+      "GSAP을 활용해 데스크톱 환경에서 가로로 이동하는 콘텐츠를 구현했습니다.",
+      "모바일 환경에서는 Swiper를 활용해 콘텐츠를 편리하게 탐색할 수 있도록 구성했습니다.",
+      "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성했습니다.",
     ],
 
     retrospective: "",
@@ -87,21 +75,9 @@ const projectData = [
 
     // 주요 구현 내용
     keyPoints: [
-      {
-        title: "VIDEO INTERACTION",
-        description:
-          "인트로 영역에 실내 영상을 활용해 공간의 분위기를 전달했습니다.",
-      },
-      {
-        title: "SCROLL INTERACTION",
-        description:
-          "스크롤에 따라 이미지와 콘텐츠가 자연스럽게 이어지도록 구성했습니다.",
-      },
-      {
-        title: "GALLERY",
-        description:
-          "복도 갤러리 등 이미지 중심의 인터랙션을 구현했습니다.",
-      },
+      "인트로 영역에 실내 영상을 활용해 공간의 분위기를 전달했습니다.",
+      "스크롤에 따라 이미지와 콘텐츠가 자연스럽게 이어지도록 구성했습니다.",
+      "복도 갤러리 등 이미지 중심의 인터랙션을 구현했습니다.",
     ],
 
     // 프로젝트를 통해 배운 점
@@ -141,21 +117,9 @@ const projectData = [
       "음악을 반복해서 듣는 경험에서 착안한 브랜드 웹사이트입니다. LOOP의 무한 반복이라는 의미를 시각적으로 표현하고, 브랜드의 개성을 전달하는 데 중점을 두었습니다.",
 
     keyPoints: [
-      {
-        title: "BRAND IDENTITY",
-        description:
-          "LOOP의 알파벳 oo를 무한대 기호처럼 표현해 브랜드의 의미를 담았습니다.",
-      },
-      {
-        title: "VISUAL DESIGN",
-        description:
-          "퍼플과 다크 컬러를 중심으로 음악 브랜드의 개성을 표현했습니다.",
-      },
-      {
-        title: "BRAND MESSAGE",
-        description:
-          "'Play the Loop. Feel the Loop. Enjoy the Loop.'이라는 슬로건을 활용했습니다.",
-      },
+      "LOOP의 알파벳 oo를 무한대 기호처럼 표현해 브랜드의 의미를 담았습니다.",
+      "퍼플과 다크 컬러를 중심으로 음악 브랜드의 개성을 표현했습니다.",
+      "'Play the Loop. Feel the Loop. Enjoy the Loop.'이라는 슬로건을 활용했습니다.",
     ],
 
     retrospective: "",
@@ -193,21 +157,9 @@ const projectData = [
       "뜨개 활동과 작업 과정을 기록하고 사람들과 소통할 수 있는 커뮤니티 웹사이트입니다. 상품 판매보다는 기록과 정보 공유, 모임을 중심으로 구성했습니다.",
 
     keyPoints: [
-      {
-        title: "HORIZONTAL SCROLL",
-        description:
-          "GSAP을 활용해 데스크톱 환경에서 가로로 이동하는 콘텐츠를 구현했습니다.",
-      },
-      {
-        title: "SWIPER",
-        description:
-          "모바일 환경에서는 Swiper를 활용해 콘텐츠를 편리하게 탐색할 수 있도록 구성했습니다.",
-      },
-      {
-        title: "RESPONSIVE WEB",
-        description:
-          "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성했습니다.",
-      },
+      "GSAP을 활용해 데스크톱 환경에서 가로로 이동하는 콘텐츠를 구현했습니다.",
+      "모바일 환경에서는 Swiper를 활용해 콘텐츠를 편리하게 탐색할 수 있도록 구성했습니다.",
+      "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성했습니다.",
     ],
 
     retrospective: "",

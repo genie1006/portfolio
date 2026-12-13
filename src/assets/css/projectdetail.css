@@ -1,0 +1,57 @@
+#detail{
+  padding: 5rem 0;
+}
+#detail>.inner{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.detail_tit{
+  color: var(--bg);
+  background-color: var(--bg_b);
+  padding: 1rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.detail_tit h4{}
+.detail_tit h1{}
+.detail_tit h3{}
+
+.detail_btn{}
+.detail_btn .btn_list{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.detail_btn .btn_list a{
+  flex: 1;
+  padding: 1.5rem 0;
+  border-radius: 20px;
+  border: 1px solid var(--text);
+  color: var(--text);
+  text-align: center;
+  cursor: pointer;
+}
+
+.detail_btn .website{
+  margin-top: 1rem;
+  width: 100%;
+  padding: 1.5rem 0;
+  border-radius: 20px;
+  background-color: var(--text);
+  color: var(--bg);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+.detail_btn .website img{
+  width: 1.5rem;
+  object-fit: contain;
+
+}
