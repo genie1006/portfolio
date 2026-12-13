@@ -48,8 +48,7 @@ const projectData = [
       github: "",
     },
 
-    thumbnail: "/img/",
-    images: [],
+    image: "/img/hancolog.jpg",
   },
   
   {
@@ -117,7 +116,7 @@ const projectData = [
     },
 
     // 대표 이미지
-    images: ["/img/chateau.png"],
+    image: "/img/chateau.png",
   },
 
   {
@@ -168,8 +167,7 @@ const projectData = [
       github: "",
     },
 
-    thumbnail: "/img/",
-    images: [],
+    image: "/img/loop.png",
   },
 
   {
@@ -221,8 +219,7 @@ const projectData = [
       github: "",
     },
 
-    thumbnail: "/img/",
-    images: [],
+    image: "/img/badasum.jpg",
   },
 ];
 

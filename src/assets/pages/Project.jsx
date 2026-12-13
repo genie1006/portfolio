@@ -69,19 +69,19 @@ export const Project = () => {
         <div className="array">
           <div className="array_cate">
             <button
-              className={`category ${category === "ALL" ? "active" : ""}`}
+              className={`category all ${category === "ALL" ? "active" : ""}`}
               onClick={() => setCategory("ALL")}
             >
               ALL <span>{allCount}</span>
             </button>
             <button
-              className={`category ${category === "PERSONAL" ? "active" : ""}`}
+              className={`category personal ${category === "PERSONAL" ? "active" : ""}`}
               onClick={() => setCategory("PERSONAL")}
             >
               PERSONAL <span>{personalCount}</span>
             </button>
             <button
-              className={`category ${category === "TEAM" ? "active" : ""}`}
+              className={`category team ${category === "TEAM" ? "active" : ""}`}
               onClick={() => setCategory("TEAM")}
             >
               TEAM <span>{teamCount}</span>
