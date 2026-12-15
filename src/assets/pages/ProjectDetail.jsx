@@ -29,11 +29,14 @@ export const ProjectDetail = () => {
     overview,
     keyPoints,
     retrospective,
+  } = project
+
+  const {
     presentation,
     design,
     github,
     website
-  } = project
+  } = project.links
 
   const info = [
     {
@@ -84,13 +87,39 @@ export const ProjectDetail = () => {
 
           <div className="detail_btn">
             <div className="btn_list">
-              <a href={presentation} target="_blank" rel="noreferrer">
-                <h5>PRESENTATION</h5>
-              </a>
+              {presentation && (
+                <a
+                  href={`${import.meta.env.BASE_URL}${presentation.replace(/^\//, "")}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <h5>PRESENTATION</h5>
+                </a>
+              )}
 
-              <a href={design} target="_blank" rel="noreferrer">
-                <h5>DESIGN</h5>
-              </a>
+              {/* {design && (
+                <a
+                  href={`${import.meta.env.BASE_URL}${design.replace(/^\//, "")}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <h5>DESIGN</h5>
+                </a>
+              )} */}
+
+              {design && (
+                <a
+                  href={
+                    design.startsWith("http")
+                      ? design
+                      : `${import.meta.env.BASE_URL}${design.replace(/^\//, "")}`
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <h5>DESIGN</h5>
+                </a>
+              )}
 
               <a href={github} target="_blank" rel="noreferrer">
                 <h5>GITHUB</h5>
