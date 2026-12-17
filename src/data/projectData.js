@@ -6,34 +6,36 @@ const projectData = [
     category: "PERSONAL",
 
     period: {
-      start: "",
-      end: "",
+      start: "2026-06-26",
+      end: "2026-07-19",
     },
 
     featured: true,
 
     role: [],
 
-    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma", "React", "Git", "GitHub", "Vite",],
+    stack: ["HTML5", "CSS3", "JavaScript", "jQuery", "Photoshop", "Figma",],
 
-    summary: "한 코, 한 코 기록하는 뜨개 커뮤니티",
+    summary: "뜨개 기록&커뮤니티 웹사이트",
 
     overview:
-      "뜨개 활동과 작업 과정을 기록하고 사람들과 소통할 수 있는 커뮤니티 웹사이트입니다. 상품 판매보다는 기록과 정보 공유, 모임을 중심으로 구성했습니다.",
+      "뜨개 활동과 작업 과정을 기록하고 사람들과 소통할 수 있는 커뮤니티 웹사이트입니다. 상품 판매보다는 기록과 정보 공유, 모임을 중심으로 구성했으며, 뜨개를 하면서 실제로 필요하다고 느낀 기능들을 직접 담았습니다.",
 
     keyPoints: [
-      "GSAP을 활용해 데스크톱 환경에서 가로로 이동하는 콘텐츠를 구현했습니다.",
-      "모바일 환경에서는 Swiper를 활용해 콘텐츠를 편리하게 탐색할 수 있도록 구성했습니다.",
-      "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성했습니다.",
+      "뜨개 기록: 진행 중인 작업의 상황을 관리하고, 일기와 사진으로 작업 과정을 기록",
+      "실용 도구: 필요한 실의 양을 계산하는 실 계산기와, 사고 싶은 재료의 링크를 저장하는 위시리스트 기능 구현",
+      "커뮤니티: 정보 공유와 모임을 위한 커뮤니티 페이지 구성",
+      "PC와 모바일 환경에 맞춰 콘텐츠 배치와 탐색 방식을 다르게 구성",
+      "로컬 스토리지를 활용해 사용자의 기록이 저장·유지되도록 구현",
     ],
 
-    retrospective: "",
+    retrospective: "실제로 만들고 운영해보고 싶은 사이트를 직접 제작해본 뜻깊은 프로젝트였습니다. 뜨개를 하면서 불편했던 점과 필요했던 기능을 직접 구현하고, 만든 기능을 스스로 사용해볼 수 있어서 즐거웠습니다. 다만 로컬 스토리지에 의존한 구조라 실제 서비스로 운영하기에는 부족함이 있어, 이후에는 서버와 데이터베이스를 연동하는 방식까지 배워 보완해보고 싶습니다.",
 
     links: {
-      website: "http://genie655.dothome.co.kr/hancolog/",
-      presentation: "",
-      design: "",
-      github: "",
+      website: "https://genie1006.github.io/hancolog/",
+      presentation: "https://www.figma.com/deck/sgeKyR6a5C4fGG1lo1HE7k",
+      design: "https://www.figma.com/design/axzEKRS9mfVSKoo034SxEB/%ED%95%9C%EC%BD%94%EB%A1%9C%EA%B7%B8?node-id=520-85&t=33RqjadmdnZR9IZz-1",
+      github: "https://github.com/genie1006/hancolog.git",
     },
 
     image: "/img/hancolog.jpg",
