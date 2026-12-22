@@ -48,11 +48,25 @@
   display: flex;
   gap: 1rem;
   background-color: var(--text);
+  color: var(--bg);
   text-align: center;
   justify-content: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
-.detail_btn>h5{
-  color: var(--bg);
+
+/* PC */
+@media (hover: hover) and (pointer: fine) {
+  .workcard .detail_btn:hover{
+    transform: scale(1.06);
+  }
+}
+/* 모바일 · 태블릿 */
+@media (hover: none) {
+  .workcard .detail_btn:hover{
+    transform: scale(0.92);
+  }
 }
 .detail_btn>img{
   width: 1.5rem;

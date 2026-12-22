@@ -97,16 +97,6 @@ export const ProjectDetail = () => {
                 </a>
               )}
 
-              {/* {design && (
-                <a
-                  href={`${import.meta.env.BASE_URL}${design.replace(/^\//, "")}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <h5>DESIGN</h5>
-                </a>
-              )} */}
-
               {design && (
                 <a
                   href={

@@ -1,7 +1,7 @@
 #info{
   background-color: var(--bg_y);
   height: 500px;
-  color: var(--text);
+  color: var(--text_bl);
 }
 #info .inner{
   display: flex;
@@ -15,10 +15,14 @@
   gap: 1rem;
 }
 .about>h4{
+  color: var(--text);
   text-transform: uppercase;
 }
 .cover_letter{}
-.cover_letter button{
+.cover_letter a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 200px;
   height: 200px;
   background-color: transparent;
@@ -26,8 +30,24 @@
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
+  color: var(--bg);
   cursor: pointer;
+  transition: transform 0.3s ease;
+  -webkit-tap-highlight-color: transparent;
 }
-.cover_letter button h5{
+/* PC : 마우스 hover */
+@media (hover: hover) and (pointer: fine) {
+  .cover_letter a:hover {
+    transform: scale(1.06);
+  }
+}
+
+/* 태블릿 · 모바일 : 터치 */
+@media (hover: none) {
+  .cover_letter a:active {
+    transform: scale(0.92);
+  }
+}
+.cover_letter a h5{
   color: var(--bg);
 }

@@ -38,7 +38,7 @@ const projectData = [
       github: "https://github.com/genie1006/hancolog.git",
     },
 
-    image: "/img/hancolog.jpg",
+    image: "/img/hancolog.png",
   },
   
   {
@@ -172,7 +172,7 @@ const projectData = [
       github: "https://github.com/genie1006/badasumLab.git",
     },
 
-    image: "/img/badasum.jpg",
+    image: "/img/badasum.png",
   },
 ];
 

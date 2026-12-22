@@ -35,6 +35,20 @@
   color: var(--text);
   text-align: center;
   cursor: pointer;
+  transition: transform 0.3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+/* PC */
+@media (hover: hover) and (pointer: fine) {
+  .detail_btn .btn_list a:hover{
+    transform: scale(1.06);
+  }
+}
+/* 모바일 · 태블릿 */
+@media (hover: none) {
+  .detail_btn .btn_list a:hover{
+    transform: scale(0.92);
+  }
 }
 
 .detail_btn .website{
@@ -49,6 +63,22 @@
   justify-content: center;
   gap: 1rem;
   cursor: pointer;
+  transition: transform 0.3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+/* PC */
+@media (hover: hover) and (pointer: fine) {
+  
+.detail_btn .website:hover{
+    transform: scale(1.06);
+  }
+}
+/* 모바일 · 태블릿 */
+@media (hover: none) {
+  
+.detail_btn .website:hover{
+    transform: scale(0.92);
+  }
 }
 .detail_btn .website img{
   width: 1.5rem;
