@@ -14,9 +14,14 @@ export const Info = () => {
           </h5>
         </div>
         <div className="cover_letter">
-          <button title='자기소개서 보기'>
+          <a 
+            href={`${import.meta.env.BASE_URL}img/presentation/resume.pdf`}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="자기소개서 보기"
+          >
             <h5>자세히 보기</h5>
-          </button>
+          </a>
         </div>
       </div>
     </section>
