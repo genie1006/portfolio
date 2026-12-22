@@ -1,7 +1,7 @@
 #footer{
   background-color: var(--bg_b);
   color: var(--bg);
-  height: 300px;
+  padding: 5rem 0;
 }
 #footer .inner{
   display: flex;
@@ -36,11 +36,11 @@
 }
 .cont_list .cont_item .cont_link{
   width: 4rem;
-  /* text-align: right; */
   color: var(--bg);
   font-size: 1rem;
   display: flex;
   justify-content: space-between;
+  cursor: pointer;
 }
 .cont_list .cont_item button.cont_link{
   background: none;
@@ -59,4 +59,25 @@
 .f_right .f_copy{
   font-size: 0.5rem;
   margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .cont_list .cont_item{
+    width: 400px;
+  }
+}
+@media (max-width: 600px) {
+  .cont_list .cont_item{
+    width: 300px;
+  }
+}
+@media (max-width: 480px) {
+  #footer .inner{
+    flex-direction: column;
+    justify-content: center;
+    gap: 5rem;
+  }  
+  .cont_list .cont_item{
+    width: 100%;
+  }
 }

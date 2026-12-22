@@ -1,13 +1,18 @@
 #work{
   border-top: 1px solid var(--bg_b);
-  padding: 100px 0;
+  padding: 5rem 0;
 }
 
 .work_list{
   display: flex;
-  gap: 30px;
-  margin-top: 50px;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
 }
 .work_list .workcard{
   flex: 1;
+}
+@media (max-width: 480px) {
+  .work_list{
+    flex-direction: column;
+  }
 }

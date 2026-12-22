@@ -1,26 +1,28 @@
 #hero{
-  height: 980px;
   background-color: var(--text);
   color: var(--bg);
+  padding: 5rem 0;
 }
 #hero .inner{
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 5rem;
 }
 .top{
   width: 100%;
-  height: 500px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 .top .image{
   width: 500px;
-  height: 500px;
+  aspect-ratio: 1 / 1;
 }
 .top .image img{
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   object-position: center;
 }
@@ -35,6 +37,44 @@
 .top .name h1{
   text-align: right;
 }
-.bottom{
-  padding-top: 100px;
+
+@media (max-width: 900px) {
+  .top .image{
+    width: 400px;
+  }
+  .top .name{
+    height: 400px;
+  }
+}
+@media (max-width: 768px) {
+  .top .image{
+    width: 320px;
+  }
+  .top .name{
+    height: 320px;
+  }
+}
+@media (max-width: 600px) {
+  .top .image{
+    width: 250px;
+  }
+  .top .name{
+    height: 250px;
+  }
+}
+@media (max-width: 480px) {
+  .top{
+    height: fit-content;
+    flex-direction: column;
+    gap: 5rem;
+    justify-content: center;
+    align-items: start;
+  }
+  .top .image{
+    width: 200px;
+  }
+  .top .name{
+    height: fit-content;
+    width: 100%;
+  }
 }

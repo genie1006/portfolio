@@ -18,6 +18,7 @@
   color: var(--color);
   background-color: transparent;
   transition: 0.3s;
+  font-size: 1rem;
 }
 .array .array_cate .category.all{
   --color: var(--text);
@@ -41,11 +42,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 0.4rem;
   border: none;
   background: none;
   cursor: pointer;
   color: var(--bg_b);
+  font-size: 1rem;
 }
 .array .array_order .order_btn .arrow{
   width: 0.35rem;
@@ -64,23 +66,30 @@
   min-width: 4.5rem;
   padding: 0.4rem 0;
   z-index: 10;
-  border-radius: 10px;
+  border-radius: 0.5rem;
   border: 1px solid var(--bg_b);
 }
 .array .array_order .order_list button{
   width: 100%;
-  padding: 8px;
+  padding: 0.4rem;
   border: none;
   background: none;
   cursor: pointer;
   color: var(--bg_b);
+  font-size: 1rem;
 }
 
 .works{
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 50px;
+  gap: 2.5rem;
   padding-bottom: 5rem;
 }
-.works .workcard{
+
+
+@media (max-width: 480px) {
+  .works{
+    display: flex;
+    flex-direction: column;
+  }
 }
