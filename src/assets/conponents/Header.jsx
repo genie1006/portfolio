@@ -18,12 +18,12 @@ export const Header = () => {
               </Link>
             </li>
             <li>
-              <a href="/#about">
+              <a href="/#info">
                 <h5>ABOUT</h5>
               </a>
             </li>
             <li>
-              <a href="/#contact">
+              <a href="/#footer">
                 <h5>CONTACT</h5>
               </a>
             </li>
